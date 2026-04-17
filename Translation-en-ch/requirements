@@ -1,0 +1,86 @@
+============================================================================
+PROJECT: English to Chinese Neural Machine Translation
+============================================================================
+
+This project implements three neural machine translation architectures
+progressing from basic to state-of-the-art:
+
+Phase 1: Tokenization & Embeddings
+         - BPE subword tokenizer training
+         - Word2Vec-style embedding visualization with t-SNE
+
+Phase 2: Seq2Seq with LSTM
+         - Encoder-Decoder architecture
+         - Long Short-Term Memory networks
+         - Teacher forcing training
+
+Phase 3: Seq2Seq with Attention
+         - Bahdanau Attention mechanism
+         - Query, Key, Value (Q, K, V) concept
+         - Attention alignment visualization
+
+Phase 4: Mini Transformer
+         - Multi-Head Self-Attention
+         - Positional Encoding
+         - Feed-Forward Networks
+         - Layer Normalization & Residual Connections
+
+============================================================================
+INITIAL REQUIREMENTS
+============================================================================
+
+Before running this project, ensure you have:
+
+1. Python 3.9 - 3.11 installed
+   Check with: python --version
+
+2. pip (Python package manager) updated
+   Update with: python -m pip install --upgrade pip
+
+3. (Optional) Virtual environment recommended
+   Create: python -m venv .venv
+   Activate (Windows): .venv\Scripts\activate
+   Activate (Mac/Linux): source .venv/bin/activate
+
+4. At least 4GB RAM (8GB recommended for Transformer training)
+
+5. (Optional) NVIDIA GPU with CUDA for faster training
+   If no GPU, CPU training still works (slower but functional)
+
+============================================================================
+DEPENDENCIES
+============================================================================
+
+torch>=2.0.0
+sentencepiece>=0.1.99
+numpy>=1.24.0
+matplotlib>=3.7.0
+scikit-learn>=1.2.0
+tqdm>=4.65.0
+
+============================================================================
+INSTALLATION
+============================================================================
+
+Install all dependencies at once:
+
+    pip install -r requirements.txt
+
+Or one-line terminal:
+
+    pip install torch sentencepiece numpy matplotlib scikit-learn tqdm
+
+For GPU support (NVIDIA CUDA 11.8):
+
+    pip install torch --index-url https://download.pytorch.org/whl/cu118
+    pip install sentencepiece numpy matplotlib scikit-learn tqdm
+
+============================================================================
+VERIFICATION
+============================================================================
+
+Verify installation:
+
+    python -c "import torch; import sentencepiece; import numpy; import matplotlib; import sklearn; print('All dependencies installed!')"
+
+============================================================================
